@@ -1,0 +1,7 @@
+LIBRARY "BarcodeScanerAddIn"
+
+EXPORTS
+GetClassObject
+DestroyObject
+GetClassNames
+SetPlatformCapabilities
