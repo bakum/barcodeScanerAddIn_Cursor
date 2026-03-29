@@ -1,6 +1,7 @@
 cmake_minimum_required(VERSION 3.20)
 
-project(barcodeScanerAddIn LANGUAGES CXX)
+set(BARCODESCANERADDIN_VERSION "8.0.14.1")
+project(barcodeScanerAddIn VERSION ${BARCODESCANERADDIN_VERSION} LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -65,6 +66,7 @@ target_include_directories(barcodeScanerAddIn PRIVATE
 
 target_compile_definitions(barcodeScanerAddIn PRIVATE
   BARCODESCANERADDIN_EXPORTS
+  BARCODESCANERADDIN_VERSION="${BARCODESCANERADDIN_VERSION}"
 )
 
 if(WIN32)

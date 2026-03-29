@@ -37,6 +37,10 @@
 
 #include "Component.h"
 
+#ifndef BARCODESCANERADDIN_VERSION
+#define BARCODESCANERADDIN_VERSION "0.0.0-dev"
+#endif
+
 
 class BarcodeScaner final : public Component {
 public:
@@ -49,7 +53,7 @@ public:
         off,
         on
     };
-    const char *Version = u8"8.0.14.1";
+    const char *Version = BARCODESCANERADDIN_VERSION;
     const char* INFO = u8"Copyright by Bakum Viacheslav - ##";
 
     BarcodeScaner();
